@@ -12,6 +12,7 @@ Data is pulled, organized, and analyzed. Charts are generated which are exported
 - pandas (analyze data)
 - plotly (chart data)
 - kaleideo (graphic export)
+- data motion (graphic export)
 
 ## Data sources:
 
